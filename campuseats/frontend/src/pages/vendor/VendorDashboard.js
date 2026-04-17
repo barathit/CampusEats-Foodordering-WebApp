@@ -1,8 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Package, TrendingUp, Star, Clock, Check, X, ChefHat, Bell, ToggleLeft, ToggleRight, Plus, Edit2, Trash2 } from 'lucide-react';
-import { Button, Badge, Spinner, EmptyState, Toggle, Tabs, Modal, Input } from '../components/ui/index';
-import api from '../utils/api';
+import { Button, Badge, Spinner, EmptyState, Toggle, Tabs, Modal, Input } from '../../components/ui/index';
+import api from '../../utils/api';
 import { io } from 'socket.io-client';
 import toast from 'react-hot-toast';
 

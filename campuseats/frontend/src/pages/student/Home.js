@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Clock, Star, Filter, Flame, ChevronRight } from 'lucide-react';
-import { Skeleton, Card, Badge } from '../components/ui/index';
-import api from '../utils/api';
-import useAuthStore from '../store/authStore';
+import { Skeleton, Card, Badge } from '../../components/ui/index';
+import api from '../../utils/api';
+import useAuthStore from '../../store/authStore';
 
 export default function Home() {
   const { user } = useAuthStore();

@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { User, Phone, GraduationCap, Wallet as WalletIcon, Plus, ArrowUpRight, ArrowDownLeft } from 'lucide-react';
-import { Button, Input, Badge } from '../components/ui/index';
-import useAuthStore from '../store/authStore';
-import api from '../utils/api';
+import { Button, Input, Badge } from '../../components/ui/index';
+import useAuthStore from '../../store/authStore';
+import api from '../../utils/api';
 import toast from 'react-hot-toast';
 
 export function Profile() {

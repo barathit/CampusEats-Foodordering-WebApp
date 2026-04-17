@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Mail, Lock, Eye, EyeOff, User, Phone, GraduationCap } from 'lucide-react';
-import { Button, Input } from '../components/ui/index';
-import useAuthStore from '../store/authStore';
+import { Button, Input } from '../../components/ui/index';
+import useAuthStore from '../../store/authStore';
 import toast from 'react-hot-toast';
 
 const AuthLayout = ({ children, title, subtitle }) => (

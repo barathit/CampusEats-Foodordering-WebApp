@@ -1,8 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { ArrowLeft, Star, Clock, CheckCircle, XCircle, Package, ChefHat, Bell } from 'lucide-react';
-import { Button, Badge, Spinner, EmptyState, Tabs } from '../components/ui/index';
-import api from '../utils/api';
+import { Button, Badge, Spinner, EmptyState, Tabs } from '../../components/ui/index';
+import api from '../../utils/api';
 import { io } from 'socket.io-client';
 import toast from 'react-hot-toast';
 

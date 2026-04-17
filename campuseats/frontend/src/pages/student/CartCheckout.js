@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { Minus, Plus, Trash2, Tag, ArrowLeft, ShoppingBag, Wallet, CreditCard, Banknote } from 'lucide-react';
-import { Button, Input, Card, Badge } from '../components/ui/index';
-import useCartStore from '../store/cartStore';
-import useAuthStore from '../store/authStore';
-import api from '../utils/api';
+import { Button, Input, Card, Badge } from '../../components/ui/index';
+import useCartStore from '../../store/cartStore';
+import useAuthStore from '../../store/authStore';
+import api from '../../utils/api';
 import toast from 'react-hot-toast';
 
 export function Cart() {

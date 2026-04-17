@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Star, Clock, ShoppingCart, Plus, Minus, ArrowLeft, Search } from 'lucide-react';
-import { Button, Badge, Spinner, EmptyState } from '../components/ui/index';
-import useCartStore from '../store/cartStore';
-import api from '../utils/api';
+import { Button, Badge, Spinner, EmptyState } from '../../components/ui/index';
+import useCartStore from '../../store/cartStore';
+import api from '../../utils/api';
 import toast from 'react-hot-toast';
 
 export default function VendorDetail() {

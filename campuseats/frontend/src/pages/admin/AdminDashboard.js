@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Users, Store, ShoppingBag, TrendingUp, Check, X, Bell, Eye } from 'lucide-react';
-import { Button, Badge, Spinner, EmptyState, Tabs, Modal, Input } from '../components/ui/index';
-import api from '../utils/api';
+import { Button, Badge, Spinner, EmptyState, Tabs, Modal, Input } from '../../components/ui/index';
+import api from '../../utils/api';
 import toast from 'react-hot-toast';
 
 export default function AdminDashboard() {
